@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "245243166172",
+    "project_id": "marichips-50d7a",
+    "storage_bucket": "marichips-50d7a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:245243166172:android:43c53fb39dd4bb0f1ce319",
+        "android_client_info": {
+          "package_name": "com.example.marichips"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYWz-5ST_LNJEijE8nzYB-mLjRnBsAu3Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
