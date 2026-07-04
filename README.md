@@ -15,7 +15,7 @@ Aplicación móvil integral desarrollada en **Flutter** diseñada específicamen
 ## 🛠️ Tecnologías y Herramientas
 
 *   **Frontend:** [Flutter](https://flutter.dev/) (Dart) 💙
-*   **Backend & Base de Datos:** [Firebase Firestore](https://firebase.google.com/docs/firestore) 🔥 (NoSQL en tiempo real)
+*   **Backend & Base de Datos:** [Firebase Firestore](https://firebase.google.com/docs/firestore) 🔥
 *   **Autenticación:** Firebase Auth 🔐
 *   **Gestión de Fechas/Monedas:** Paquete `intl` 📅
 
